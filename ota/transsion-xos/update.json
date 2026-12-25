@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "device": "transsion-xos-tour",
+  "channel": "tour",
+  "latest_version_code": 10100,
+  "latest_version_name": "v10.1-tour",
+  "patch_min_base_version_code": 10000,
+  "patch_url": "https://github.com/qiaoshou-rom/qiaoshou-rom/releases/download/transsion-xos-v10.1-tour/transsion-xos-v10.1-tour-patch.zip",
+  "patch_sha256": "3fa3f1e3ab4c6e9e9ae69cb94ad3555ef706eb4055941a51e13a1820f5e6948e",
+  "patch_size_bytes": 1166,
+  "mandatory": false,
+  "published_at": "2026-12-25T12:00:00+08:00",
+  "changelog_url": "https://github.com/qiaoshou-rom/qiaoshou-rom/releases/tag/transsion-xos-v10.1-tour",
+  "comment": "v10.1: first OTA patch for v10-tour base (10000). Proves check/download/verify/apply channel; no functional change."
+}
